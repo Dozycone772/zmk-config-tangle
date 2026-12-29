@@ -1,0 +1,5 @@
+config SHIELD_TANGLE_LEFT
+	def_bool $(shields_list_contains,tangle_left)
+
+config SHIELD_TANGLE_RIGHT
+	def_bool $(shields_list_contains,tangle_right)
